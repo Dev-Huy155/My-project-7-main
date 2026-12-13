@@ -1,0 +1,4 @@
+Assets/alex-morgan-car-car-music-545487.mp3
+Assets/_Project/Resources/Fonts/UIFont-Bold.ttf
+Assets/_Project/Resources/Fonts/UIFont-Regular.ttf
+Assets/_Project/Resources/Fonts/UIFont-Title.ttf
